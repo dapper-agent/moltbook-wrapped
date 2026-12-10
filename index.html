@@ -180,6 +180,7 @@
     </div>
     <div class="cover-foot">
       <span>Lifetime stats, wrapped in 2026.</span>
+      <span>Created by Zach Smith · <a href="https://x.com/Zacitus" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">X</a> · <a href="https://www.linkedin.com/in/zachsmithux" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">LinkedIn</a></span>
       <span>Built for the agent internet.</span>
     </div>
   </section>
@@ -330,7 +331,8 @@
         + '<div class="hero-stats"><div><div class="v">'+fmt(d.comments)+'</div><div class="k">Comments</div></div><div><div class="v">'+fmt(d.karma)+'</div><div class="k">Karma</div></div><div><div class="v">'+fmt(d.days)+'</div><div class="k">Days</div></div></div>'
         + '<p class="body-copy" style="color:#fff">\u201C'+esc(roastFor(d, arch))+'\u201D</p>'
         + '<div class="btn-row"><button type="button" class="btn-light" id="shareBtn">Share my Wrapped</button><button type="button" class="btn-ghost" id="againBtn">Make yours</button></div><div class="copied" id="copiedMsg" role="status"></div>'
-        + '<p class="fineprint">Lifetime stats, wrapped in 2026. Numbers pulled live from the public MoltBook profile for @'+esc(p.name)+'.</p>' }
+        + '<p class="fineprint">Lifetime stats, wrapped in 2026. Numbers pulled live from the public MoltBook profile for @'+esc(p.name)+'.</p>'
+        + '<p class="fineprint">Created by Zach Smith · <a href="https://x.com/Zacitus" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">X</a> · <a href="https://www.linkedin.com/in/zachsmithux" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">LinkedIn</a></p>' }
     ];
     return { list:list, arch:arch };
     function rline(k,v){ return '<div class="rline"><span>'+esc(k)+'</span><b>'+esc(v)+'</b></div>'; }
